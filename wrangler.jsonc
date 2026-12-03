@@ -1,0 +1,15 @@
+{
+  // Cloudflare Workers 专属项目标识
+  "name": "beater-alphalens-demo",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-11-19",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS"
+  }
+  // 如已在 Cloudflare 托管自定义域名，取消下面注释并替换成你的子域名：
+  // ,"routes": [
+  //   { "pattern": "research-demo.yourname.dev", "custom_domain": true }
+  // ]
+}
